@@ -2,8 +2,9 @@
 
 # MindLoom
 
-### *Weaves messy, loose threads of thought into a neat, connected, organized knowledge graph.*
+### *Weaves messy, loose threads of thought into a neat, organised vault and knowledge graph.*
 
+[![Release](https://img.shields.io/badge/Release-v0.1.0-0969DA?style=for-the-badge)](https://github.com/apoorvaaaa5/mindloom/releases/tag/v0.1.0)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Linux](https://img.shields.io/badge/Linux-systemd--user-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://systemd.io/)
 [![Obsidian](https://img.shields.io/badge/Obsidian-PARA%20%2B%20MOCs-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)](https://obsidian.md/)
@@ -85,21 +86,21 @@ flowchart LR
    > `install.sh` saves your configuration, initializes the PARA folder layout and a starter `STYLE_GUIDE.md` in your vault (if not already present), and registers + starts a Linux `systemd --user` background service so it runs automatically on login without needing an open terminal.
 
 3. **Customize your personal rules in one place (Optional):**
-   Open `STYLE_GUIDE.md` in your vault and edit the **`## Custom Rules (Edit Here)`** section at the top to add your own folder preferences, tags, or formatting tastes.
+   Open `STYLE_GUIDE.md` in your vault (copied from [STYLE_GUIDE.example.md](STYLE_GUIDE.example.md)) and edit the **`## Custom Rules (Edit Here)`** section at the top to add your own folder preferences, tags, or formatting tastes.
 
 ---
 
 ## Project & Vault Structure
 
 ### Repository Layout
-```text
-mindloom/
-├── install.sh                 # One-command installer & systemd service setup
-├── kb_autoformat.py           # Zero-dependency background watcher & agent runner
-├── STYLE_GUIDE.example.md     # Starter declarative rulebook (copied to vault)
-├── docs/screenshots/          # Example before/after & graph screenshots
-└── README.md
-```
+
+| Path | Purpose |
+| :--- | :--- |
+| [install.sh](install.sh) | One-command installer & `systemd --user` service setup |
+| [kb_autoformat.py](kb_autoformat.py) | Zero-dependency background watcher & agent runner |
+| [STYLE_GUIDE.example.md](STYLE_GUIDE.example.md) | Starter declarative rulebook (copied to vault) |
+| [docs/screenshots/](docs/screenshots/) | Example before/after & graph screenshots |
+| [LICENSE](LICENSE) | MIT License |
 
 ### Vault Layout Created (Usual PARA + MOCs)
 ```text
@@ -153,4 +154,4 @@ systemctl --user start mindloom
 
 ## License
 
-MIT
+Released under the [MIT License](LICENSE).
